@@ -11,7 +11,9 @@ pipeline {
 
         stage('Checkout') {
             steps {
-                git 'https://github.com/shashanknaik1305/jenkins-docker-integ.git'
+                git branch: 'main',
+                    url: 'https://github.com/shashanknaik1305/jenkins-docker-integ.git'
+                sh 'git branch'
             }
         }
 
